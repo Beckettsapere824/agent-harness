@@ -133,7 +133,8 @@ def _resolve_model(key: str) -> str:
         print(f"model: {chosen} (from GROK_MODEL)")
         return chosen
     status, body = _request("GET", f"{BASE}/models", key)
-    if status in (401, 403):
+    # xAI answers a bad key with HTTP 400 and "Incorrect API key", not only 401.
+    if status in (401, 403) or "api key" in body.lower():
         raise SystemExit(
             f"GET /v1/models rejected XAI_API_KEY (HTTP {status}). "
             "The key was not printed."
