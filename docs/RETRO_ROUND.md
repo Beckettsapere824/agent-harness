@@ -4,6 +4,25 @@ Newest at the top. Substantive rounds require an entry here in addition to state
 
 ---
 
+## 2026-12-05 — Public Grok packaging
+
+**What was attempted**  
+Make the GitHub face readable, in about a minute, as an OSS harness for building with Grok, without rewriting `AGENT.md`’s operating contract.
+
+**What landed**  
+README; `docs/GROK.md`; a thicker `.grok/README.md`; `examples/grok` smoke that exits 0 with no key; adopters note naming Agent-GUI only; v0.1.0 notes; local-checks workflow (init, audit, assert_no_stub, structural eval). E3 in `docs/EXIT_CRITERIA.md` now matches `feature_list.json`. The Orches companion link was removed because no public repository by that name exists under this account. Check scripts are executable in git so the audit’s `+x` check can pass on a fresh checkout.
+
+**What did not**  
+No official Grok integration, no claim of API traffic, no new eval campaign, no F007, no public Orches repo. E3’s strict isolation bar stays open.
+
+**Lessons**  
+The public README had drifted from `feature_list.json` (E3 still said “S1 done”) and pointed at a companion repo that is not on GitHub. Packaging has to quote the files, including the partial credit.
+
+**Next**  
+`bash eval/tasks/ms02_todo/verify.sh` score file if wanted, without calling E3 met; or F007.
+
+---
+
 ## 2026-11-24 — Orches + Skills layer
 
 **What was attempted**  

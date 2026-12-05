@@ -53,8 +53,10 @@ Protocol text: `docs/PERSISTENCE_TEST.md`. Duration log: `runs.md`.
 | Structural (0–100) | 88.24 → 100 (static ceiling) | ≥ 90 |
 | Continuity (static) | 100 when disciplined | ≥ 90 |
 | Multi-session pack MS01 | 70 (one-shot honesty) | ≥ 80 fair multi-dialog |
-| Multi-session pack MS02 | in progress (S1 done) | ≥ 75 fair multi-dialog |
+| Multi-session pack MS02 | functional done; fair-isolation credit partial (`feature_list.json` MS02) | ≥ 75 fair multi-dialog |
 | External | N/A in this env | mapping only |
+
+The MS02 baseline cell used to say “S1 done”. That lagged `feature_list.json`, which marks the command set and ledger done and withholds strict isolation credit. The target column is unchanged and unmet.
 
 ---
 

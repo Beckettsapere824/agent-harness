@@ -1,0 +1,7 @@
+# Local secrets. Never commit API keys.
+.env
+examples/grok/.env
+
+# Bytecode from local eval runs
+__pycache__/
+*.pyc

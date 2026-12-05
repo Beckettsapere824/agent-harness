@@ -1,0 +1,23 @@
+name: local-checks
+
+# Local harness checks only. Does not call api.x.ai and does not read an API key.
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  local:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Startup check
+        run: ./init.sh
+      - name: Harness audit
+        run: ./audit-harness.sh
+      - name: Content integrity
+        run: ./tools/assert_no_stub.sh
+      - name: Structural eval
+        run: python3 -m eval.run_suite --suite structural --no-write
