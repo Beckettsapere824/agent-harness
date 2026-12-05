@@ -23,7 +23,7 @@ Read on every startup after AGENT.md. New failure classes discovered in any dial
 
 ### File push / content integrity
 
-- See `docs/HARNESS_PUSH_GATE.md`. No PLACEHOLDER / stub content for critical paths.
+- See `docs/HARNESS_PUSH_GATE.md`. No stub tokens listed there, and no near-empty critical files.
 - After any non-trivial push, verify with `get_file_contents` (size + required markers).
 
 ### Scope

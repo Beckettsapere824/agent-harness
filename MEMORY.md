@@ -8,10 +8,11 @@ Newest entries at the **top** of each section.
 
 ### Current focus
 
+- **Public face:** README, `docs/GROK.md`, `.grok/README.md`, and `examples/grok/` describe the Grok connector path and an optional API smoke. No official integration claimed.
 - **Sandbox control:** `docs/SANDBOX_CONTROL.md` landed (P-NP 1.2GiB Lean lessons).
-- **MS02:** implementation complete (add/list/done/rm + ledger 1–3). Marked done with honesty note on dialog isolation.
-- **Orches + sync contract:** live.
-- **Next:** real identity packs via orches-factory-1, or connector-driven capability expansion.
+- **MS02:** implementation complete (add/list/done/rm + ledger 1–3). Marked done with honesty note on dialog isolation. E3 strict bar still open (`docs/EXIT_CRITERIA.md`).
+- **Orches:** identity rules live in `AGENT.md`. No public Orches repository (the GitHub URL 404s).
+- **Next:** formal `bash eval/tasks/ms02_todo/verify.sh` score file if wanted, or F007. Do not claim E3 met.
 
 ### Done
 
@@ -48,6 +49,10 @@ Newest entries at the **top** of each section.
 ---
 
 ## Log
+
+### 2026-12-05
+
+- Public Grok packaging: README, docs/GROK.md, examples/grok smoke (exit 0 with no key), adopters note (Agent-GUI only), E3 status aligned with feature_list, local-checks workflow. No API key committed.
 
 ### 2026-11-25
 

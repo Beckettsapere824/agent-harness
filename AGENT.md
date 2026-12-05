@@ -171,5 +171,7 @@ When copying the harness into another project, replace project-specific checks i
 | `work/` | Pack implementation workspace |
 | `docs/` | PERSISTENCE_TEST, benchmarks, on-demand detail |
 | `.grok/README.md` | Grok-oriented notes |
+| `docs/GROK.md` | Grok Bot + GitHub connector; optional API notes |
+| `examples/grok/` | Optional API smoke (exits 0 with no key) |
 
 Keep this file short. Put project facts and long lessons in `docs/` or domain files, not here.

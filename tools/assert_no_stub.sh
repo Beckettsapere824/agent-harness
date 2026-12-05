@@ -47,7 +47,8 @@ check_file() {
     fi
   done
 
-  # Undersize check for critical-looking paths
+  # Undersize check for critical-looking paths.
+  # work/*.json is pack state (empty todo list, zeroed counter) and is valid when tiny.
   local is_critical=0
   for g in "${CRITICAL_GLOBS[@]}"; do
     if [[ "$f" == "$g"* ]] || [[ "$f" == */"$g"* ]]; then
@@ -55,6 +56,9 @@ check_file() {
       break
     fi
   done
+  if [[ "$f" == work/*.json ]]; then
+    return 0
+  fi
   if [[ $is_critical -eq 1 ]] && [[ "$size" -lt 80 ]]; then
     # Skip empty optional placeholders that are intentionally tiny
     if [[ "$f" == *".gitkeep"* ]] || [[ "$f" == *"__init__.py"* ]]; then
@@ -73,7 +77,7 @@ else
   # Default: scan common critical locations
   while IFS= read -r -d '' f; do
     check_file "$f"
-  done < <(find AGENT.md MEMORY.md feature_list.json progress.md session-handoff.md runs.md init.sh audit-harness.sh docs tools eval work -type f 2>/dev/null -print0 || true)
+  done < <(find AGENT.md MEMORY.md feature_list.json progress.md session-handoff.md runs.md init.sh audit-harness.sh docs tools eval work -type f ! -path '*/__pycache__/*' ! -name '*.pyc' 2>/dev/null -print0 || true)
 fi
 
 if [[ $fail -ne 0 ]]; then

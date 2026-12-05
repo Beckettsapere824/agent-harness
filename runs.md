@@ -4,6 +4,15 @@ Newest entries at the top.
 
 ---
 
+## 2026-12-05 — Public Grok packaging
+
+- **Duration:** documentation session
+- **Feature:** GitHub face (README, docs/GROK.md, examples/grok, local checks). Not a feature_list id.
+- **Outcome:** Connector path and optional API smoke documented without an official-integration claim. E3 wording matched to feature_list (partial, not met). Smoke script exits 0 when XAI_API_KEY is unset. No key committed.
+- **Handoff quality:** High — progress, handoff, MEMORY, and RETRO updated. Next exact is the optional MS02 verify score file or F007.
+
+---
+
 ## 2026-11-24 — Orches identity system + harness sync contract
 
 - **Duration:** focused design+implementation dialog
